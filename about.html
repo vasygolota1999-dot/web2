@@ -1,0 +1,35 @@
+function showBrowser() {
+    var name = navigator.appName;
+    var version = navigator.appVersion;
+    document.write("Браузер: " + name + "<br>");
+    document.write("Версія: " + version);
+}
+
+function calc() {
+    var a = 10, b = 5;
+    document.write("Сума: " + (a + b) + "<br>");
+    document.write("Різниця: " + (a - b) + "<br>");
+    alert("Множення: " + (a * b));
+    alert("Ділення: " + (a / b));
+}
+
+function big(img) { img.width = 300; }
+function small(img) { img.width = 150; }
+
+function showImage() {
+    var images = new Array("images/cut1.jpg","images/cut2.jpg","images/cut3.jpg","images/cut4.jpg","images/cut5.jpg");
+    var radios = document.getElementsByName("style");
+    for (var i = 0; i < radios.length; i++) {
+        if (radios[i].checked) {
+            document.getElementById("resultImg").src = images[i];
+        }
+    }
+}
+
+function goToPage(sel) { window.location.href = sel.value; }
+function changeLang(sel) { window.location.href = sel.value; }
+
+function showQuote() {
+    var q = quotes[Math.floor(Math.random() * quotes.length)];
+    document.getElementById("quote").innerHTML = q;
+}
